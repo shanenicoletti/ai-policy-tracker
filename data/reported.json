@@ -23,6 +23,14 @@
     "reported_on": "2026-11-18",
     "title": "European Commission Consults on AI Act Fundamental Rights Impact Assessment Template"
   },
+  "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply": {
+    "reported_on": "2026-12-07",
+    "title": "EU AI Act Ban on Nudification Apps and Child Sexual Abuse AI Enters Application"
+  },
+  "https://digital-strategy.ec.europa.eu/en/policies/guidelines-ai-transparency-obligations": {
+    "reported_on": "2026-12-07",
+    "title": "EU Publishes Implementation Guidelines on Article 50 AI Transparency Obligations"
+  },
   "https://docs.legassembly.sk.ca/legdocs/bills/30l3s/bill30-76.pdf": {
     "reported_on": "2026-11-23",
     "title": "Saskatchewan Introduces Prevention of Deceptive Artificial Intelligence Act"
@@ -34,6 +42,10 @@
   "https://gottheimer.house.gov/posts/release-gottheimer-introduces-bipartisan-federal-legislation-to-make-ai-development-safer-and-more-transparent": {
     "reported_on": "2026-11-30",
     "title": "Bipartisan RSI Safety Act Introduced in US House to Oversee Automated AI Research"
+  },
+  "https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment": {
+    "reported_on": "2026-12-07",
+    "title": "CAISI Publishes Technical Guidelines for AI Agent Containment"
   },
   "https://www.canada.ca/en/canadian-heritage/news/2026/11/ministers-miller-and-solomon-announce-members-of-the-advisory-council-on-artificial-intelligence-and-culture.html": {
     "reported_on": "2026-11-23",
@@ -55,6 +67,10 @@
     "reported_on": "2026-11-23",
     "title": "Senate Bill Introduced Mandating SEC Rules on Corporate AI Use"
   },
+  "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security": {
+    "reported_on": "2026-12-07",
+    "title": "EBA Publishes 2026 Innovation Trends Factsheet Highlighting Near-Universal Bank AI Adoption"
+  },
   "https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261116~db374b56ab.ga.html": {
     "reported_on": "2026-11-18",
     "title": "ECB Highlights AI Debt Financing and Cyber Threats as Key Financial Stability Risks"
@@ -62,6 +78,14 @@
   "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html": {
     "reported_on": "2026-11-23",
     "title": "ECB Warns of Financial Stability Risks from AI Valuations and Infrastructure Debt"
+  },
+  "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services": {
+    "reported_on": "2026-12-07",
+    "title": "ESMA Launches EU-Wide Common Supervisory Action on AI in Investment Services"
+  },
+  "https://www.fdic.gov/news/financial-institution-letters/2026/request-information-regarding-information-technology-exams": {
+    "reported_on": "2026-12-07",
+    "title": "FDIC Requests Public Input on IT Examinations and Emerging Technology Risks"
   },
   "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors": {
     "reported_on": "2026-11-23",
@@ -75,9 +99,17 @@
     "reported_on": "2026-11-30",
     "title": "US Commerce Establishes On-Demand Consortia Pathway for AI Exports"
   },
+  "https://www.govinfo.gov/content/pkg/crec-2026-11-30/html/crec-2026-11-30-pt1-pgd1066.htm?utm_source=substack&utm_medium=email": {
+    "reported_on": "2026-12-07",
+    "title": "Senate Committee Reports Children's AI Toy Safety Bill"
+  },
   "https://www.ontario.ca/page/ontarios-data-centre-playbook": {
     "reported_on": "2026-11-30",
     "title": "Ontario Releases Data Centre Playbook for AI and Cloud Infrastructure"
+  },
+  "https://www.sec.gov/rules-regulations/self-regulatory-organization-rulemaking/sr-ltse-2026-33": {
+    "reported_on": "2026-12-07",
+    "title": "LTSE Proposes Long-Term AI Leaders Listing Segment with Annual Reviews"
   },
   "https://www.whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release": {
     "reported_on": "2026-11-18",
