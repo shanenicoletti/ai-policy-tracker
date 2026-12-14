@@ -1,4 +1,8 @@
 {
+  "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models": {
+    "reported_on": "2026-12-14",
+    "title": "European AI Office Releases Report on AI Model Manipulation Risks"
+  },
   "https://digital-strategy.ec.europa.eu/en/news/ai-act-advisory-forum-holds-its-second-meeting": {
     "reported_on": "2026-11-23",
     "title": "AI Act Advisory Forum Convenes Second Plenary and Elects Co-Chairs"
@@ -18,6 +22,10 @@
   "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk": {
     "reported_on": "2026-11-30",
     "title": "European AI Office Calls for Proposals on Embedded Evaluations for Systemic Risk GPAI Models"
+  },
+  "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity": {
+    "reported_on": "2026-12-14",
+    "title": "European Commission Launches \u20ac15 Million AI Cybersecurity Grand Challenge"
   },
   "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act": {
     "reported_on": "2026-11-18",
@@ -59,9 +67,17 @@
     "reported_on": "2026-11-30",
     "title": "Canada Expands AI Compute Access Fund with $700 Million Top-Up"
   },
+  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html": {
+    "reported_on": "2026-12-14",
+    "title": "Canada Launches National AI Literacy Initiative Under AI for All Strategy"
+  },
   "https://www.congress.gov/bill/119th-congress/house-bill/11076": {
     "reported_on": "2026-11-23",
     "title": "House Bill Proposes CISA Lead Oversight of Federal AI Agents"
+  },
+  "https://www.congress.gov/bill/119th-congress/senate-bill/5171": {
+    "reported_on": "2026-12-14",
+    "title": "U.S. Senate Passes Children's Artificial Intelligence Toy Safety Act"
   },
   "https://www.congress.gov/bill/119th-congress/senate-bill/5785": {
     "reported_on": "2026-11-23",
@@ -78,6 +94,10 @@
   "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html": {
     "reported_on": "2026-11-23",
     "title": "ECB Warns of Financial Stability Risks from AI Valuations and Infrastructure Debt"
+  },
+  "https://www.eiopa.europa.eu/publications/financial-stability-report-december-2026_en": {
+    "reported_on": "2026-12-14",
+    "title": "EIOPA Highlights Frontier AI Risks in Semi-Annual Stability Report"
   },
   "https://www.esma.europa.eu/press-news/esma-news/esma-and-national-authorities-examine-use-ai-investment-services": {
     "reported_on": "2026-12-07",
@@ -99,9 +119,17 @@
     "reported_on": "2026-11-30",
     "title": "US Commerce Establishes On-Demand Consortia Pathway for AI Exports"
   },
+  "https://www.federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change": {
+    "reported_on": "2026-12-14",
+    "title": "SEC Notices LTSE Proposal for AI Company Listing Tier"
+  },
   "https://www.govinfo.gov/content/pkg/crec-2026-11-30/html/crec-2026-11-30-pt1-pgd1066.htm?utm_source=substack&utm_medium=email": {
     "reported_on": "2026-12-07",
     "title": "Senate Committee Reports Children's AI Toy Safety Bill"
+  },
+  "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks": {
+    "reported_on": "2026-12-14",
+    "title": "NIST Releases Draft Super Intelligence Risk Management Framework 2.0"
   },
   "https://www.ontario.ca/page/ontarios-data-centre-playbook": {
     "reported_on": "2026-11-30",
@@ -114,6 +142,10 @@
   "https://www.whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release": {
     "reported_on": "2026-11-18",
     "title": "Quad Leaders Establish Super Intelligence Accelerator for Regional AI Deployment"
+  },
+  "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19": {
+    "reported_on": "2026-12-14",
+    "title": "White House Issues NSPM-19 on Super Intelligence and Cybersecurity"
   },
   "https://www.whitehouse.gov/releases/2026/11/president-trump-unleashes-whole-of-government-effort-to-protect-americas-critical-infrastructure": {
     "reported_on": "2026-11-30",
