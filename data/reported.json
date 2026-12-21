@@ -1,4 +1,12 @@
 {
+  "https://casrai.org/news/amazon-microsoft-white-house-ai-safety-accord-2026": {
+    "reported_on": "2026-12-21",
+    "title": "Amazon and Microsoft Join White House Accord on Super Intelligence"
+  },
+  "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement": {
+    "reported_on": "2026-12-21",
+    "title": "EU AI Scientific Panel Issues Opinion on AI R&D Automation and Recursive Self-Improvement"
+  },
   "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models": {
     "reported_on": "2026-12-14",
     "title": "European AI Office Releases Report on AI Model Manipulation Risks"
@@ -71,9 +79,17 @@
     "reported_on": "2026-12-14",
     "title": "Canada Launches National AI Literacy Initiative Under AI for All Strategy"
   },
+  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-launches-free-course-to-help-canadians-understand-and-use-ai-with-confidence.html": {
+    "reported_on": "2026-12-21",
+    "title": "Canada Launches National AI Literacy Course Under National AI Strategy"
+  },
   "https://www.congress.gov/bill/119th-congress/house-bill/11076": {
     "reported_on": "2026-11-23",
     "title": "House Bill Proposes CISA Lead Oversight of Federal AI Agents"
+  },
+  "https://www.congress.gov/bill/119th-congress/house-bill/5584": {
+    "reported_on": "2026-12-21",
+    "title": "House Passes Bipartisan LIFT AI Act for K-12 AI Education"
   },
   "https://www.congress.gov/bill/119th-congress/senate-bill/5171": {
     "reported_on": "2026-12-14",
@@ -82,6 +98,10 @@
   "https://www.congress.gov/bill/119th-congress/senate-bill/5785": {
     "reported_on": "2026-11-23",
     "title": "Senate Bill Introduced Mandating SEC Rules on Corporate AI Use"
+  },
+  "https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate": {
+    "reported_on": "2026-12-21",
+    "title": "Senate Unanimously Passes Export Controls Modernization Act and Chip Security Act"
   },
   "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security": {
     "reported_on": "2026-12-07",
@@ -123,9 +143,25 @@
     "reported_on": "2026-12-14",
     "title": "SEC Notices LTSE Proposal for AI Company Listing Tier"
   },
+  "https://www.federalregister.gov/documents/2026/12/14/2026-25395/off-channel-communications-safe-harbor-for-investment-advisers-broker-dealers-security-based-swap": {
+    "reported_on": "2026-12-21",
+    "title": "SEC Proposes Recordkeeping Rule Amendments Addressing AI Communications"
+  },
+  "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection": {
+    "reported_on": "2026-12-21",
+    "title": "NIST Issues Request for Information on Deepfake Detection in Forensics"
+  },
   "https://www.govinfo.gov/content/pkg/crec-2026-11-30/html/crec-2026-11-30-pt1-pgd1066.htm?utm_source=substack&utm_medium=email": {
     "reported_on": "2026-12-07",
     "title": "Senate Committee Reports Children's AI Toy Safety Bill"
+  },
+  "https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot": {
+    "reported_on": "2026-12-21",
+    "title": "FTC Reaches Record $1 Billion Children's Privacy Settlement with Google Over Gemini AI"
+  },
+  "https://www.implicator.ai/ftc-doj-say-reverse-acquihire-transactions-subject-mandatory": {
+    "reported_on": "2026-12-21",
+    "title": "FTC and DOJ Clarify Premerger Notification Rules for AI Reverse Acquihires"
   },
   "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks": {
     "reported_on": "2026-12-14",
