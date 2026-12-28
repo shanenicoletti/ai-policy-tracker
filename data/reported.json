@@ -1,4 +1,8 @@
 {
+  "https://ai-act-service-desk.ec.europa.eu/nl/resources": {
+    "reported_on": "2026-12-28",
+    "title": "EU AI Act Service Desk Issues Guidance on System Definitions and Prohibited Practices"
+  },
   "https://casrai.org/news/amazon-microsoft-white-house-ai-safety-accord-2026": {
     "reported_on": "2026-12-21",
     "title": "Amazon and Microsoft Join White House Accord on Super Intelligence"
@@ -22,6 +26,10 @@
   "https://digital-strategy.ec.europa.eu/en/news/ai-board-holds-its-tenth-meeting": {
     "reported_on": "2026-11-23",
     "title": "European AI Board Adopts New Rules of Procedure and Reviews National Enforcement"
+  },
+  "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics": {
+    "reported_on": "2026-12-28",
+    "title": "European AI Office Outlines Priorities for Frontier Robotics and Physical AI"
   },
   "https://digital-strategy.ec.europa.eu/en/news/call-expression-interest-european-ai-providers": {
     "reported_on": "2026-11-18",
@@ -74,6 +82,10 @@
   "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html": {
     "reported_on": "2026-11-30",
     "title": "Canada Expands AI Compute Access Fund with $700 Million Top-Up"
+  },
+  "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/canada-advances-to-next-phase-of-quantum-champions-program-to-strengthen-sovereign-computing-capabilities.html": {
+    "reported_on": "2026-12-28",
+    "title": "Canada Launches Phase 2 of Quantum Champions Program for Sovereign Computing"
   },
   "https://www.canada.ca/en/innovation-science-economic-development/news/2026/12/government-of-canada-advances-ai-literacy-for-canadians.html": {
     "reported_on": "2026-12-14",
@@ -150,6 +162,14 @@
   "https://www.federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection": {
     "reported_on": "2026-12-21",
     "title": "NIST Issues Request for Information on Deepfake Detection in Forensics"
+  },
+  "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law": {
+    "reported_on": "2026-12-28",
+    "title": "New York Enacts Responsible Data Center Development Act"
+  },
+  "https://www.govinfo.gov/app/details/bills-119hr8747rh": {
+    "reported_on": "2026-12-28",
+    "title": "House Committee Advances K-12 AI Literacy and Readiness Act"
   },
   "https://www.govinfo.gov/content/pkg/crec-2026-11-30/html/crec-2026-11-30-pt1-pgd1066.htm?utm_source=substack&utm_medium=email": {
     "reported_on": "2026-12-07",
